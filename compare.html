@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare Bikes — Bike Showroom (Demo)</title>
+  <meta name="description" content="Compare up to three fictional motorcycles, scooters, and electric two-wheelers side by side across demo pricing and illustrative specs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="compare">
+  <header id="siteHeader"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Compare Bikes</span>
+        </nav>
+        <h1>Compare Demo Two-Wheelers</h1>
+        <p>Compare up to three fictional models side by side across demo pricing, engine or motor capacity, illustrative mileage, fuel type, and transmission.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-strip" style="margin-bottom:2rem;">
+          <div class="cta-strip__body" style="padding:1.75rem 2rem;">
+            <span class="eyebrow">Demo Comparison Tool</span>
+            <h2 style="font-size:1.65rem;">Side-by-Side Spec Check</h2>
+            <p style="margin-bottom:1rem;">All figures, prices, and performance ratings below are illustrative demo data saved in your browser's LocalStorage.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <button type="button" class="btn btn--outline-light btn--sm" id="clearCompareBtn">Clear All Selected</button>
+              <a href="all-bikes.html" class="btn btn--primary btn--sm">Add From Catalog</a>
+            </div>
+          </div>
+          <div class="cta-strip__media" style="min-height:200px;">
+            <img src="assets/images/vehicle-comparison.webp" alt="Side-by-side vehicle specification comparison placeholder">
+          </div>
+        </div>
+
+        <div class="compare-selector-bar" id="comparePageSlots"></div>
+        <div id="comparePageTable"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Quick Add</span>
+            <h2 class="section-title">Popular Demo Models</h2>
+          </div>
+          <a href="all-bikes.html" class="btn btn--outline">Browse All 11 Models</a>
+        </div>
+        <div class="vehicle-grid" id="compareQuickAddGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/vehicles.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

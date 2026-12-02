@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Showroom — Fictional Two-Wheeler Showcase (Demo)</title>
+  <meta name="description" content="Explore fictional motorcycles, scooters, electric two-wheelers, illustrative specifications, side-by-side comparisons, and demo test-ride bookings at Bike Showroom.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <header id="siteHeader"></header>
+
+  <main>
+    <!-- Section 1: Hero Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Fictional Indian Two-Wheeler Showcase • Demo</span>
+          <h1 class="hero-title">Find Your <span>Perfect Ride</span></h1>
+          <p class="hero-subtitle">Explore Two-Wheelers Built for Every Journey — from agile urban scooters and zero-emission EVs to highway-ready cruisers and track-inspired sport bikes.</p>
+          <div class="hero-cta-group">
+            <a href="all-bikes.html" class="btn btn--primary btn--lg">Explore Bikes</a>
+            <a href="test-ride.html" class="btn btn--outline-light btn--lg">Book a Test Ride</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>11 Models</strong>
+              <span>Fictional Demo Lineup</span>
+            </div>
+            <div class="hero-metric">
+              <strong>6 Categories</strong>
+              <span>Petrol &amp; Electric Rides</span>
+            </div>
+            <div class="hero-metric">
+              <strong>Up to 3</strong>
+              <span>Side-by-Side Comparison</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img src="assets/images/hero-bike-showroom.webp" alt="Bike Showroom floor displaying a fictional sport motorcycle under studio lighting">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Browse by Category -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Vehicle Segments</span>
+            <h2 class="section-title">Browse by Category</h2>
+            <p class="section-subtitle">Jump straight into the two-wheeler segment built around your daily commute or weekend highway escape.</p>
+          </div>
+          <a href="all-bikes.html" class="btn btn--outline">View Full Catalog</a>
+        </div>
+        <div class="category-grid" id="homeCategoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Featured Motorcycles -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Demo Motorcycle Lineup</span>
+            <h2 class="section-title">Featured Motorcycles</h2>
+            <p class="section-subtitle">Original fictional models with illustrative engine capacities, transmissions, and demo starting prices.</p>
+          </div>
+          <a href="motorcycles.html" class="btn btn--dark">All Motorcycles</a>
+        </div>
+        <div class="vehicle-grid" id="featuredMotorcyclesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Popular Scooters -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Urban Mobility</span>
+            <h2 class="section-title">Popular Scooters &amp; EVs</h2>
+            <p class="section-subtitle">Lightweight city commuters and smart electric scooters engineered for effortless stop-and-go rides.</p>
+          </div>
+          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+            <a href="scooters.html" class="btn btn--outline">Petrol Scooters</a>
+            <a href="electric.html" class="btn btn--dark">Electric Two-Wheelers</a>
+          </div>
+        </div>
+        <div class="vehicle-grid" id="popularScootersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Explore by Riding Style -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Match Your Purpose</span>
+            <h2 class="section-title">Explore by Riding Style</h2>
+            <p class="section-subtitle">Filter our fictional demo fleet based on how and where you love to ride.</p>
+          </div>
+          <span class="demo-pill">5 Riding Profiles</span>
+        </div>
+        <div class="style-grid" id="ridingStyleGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Featured Vehicle Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="featured-banner">
+          <div class="featured-banner__content">
+            <span class="eyebrow">Flagship Demo Spotlight</span>
+            <h2>Ready for Your Next Adventure?</h2>
+            <p>Meet the fictional <strong>TerraX 450 Adventure</strong> — engineered with long-travel suspension, switchable dual-channel ABS, and a 17.5L touring tank for illustrative multi-day expeditions.</p>
+            <div class="featured-specs">
+              <div class="featured-spec">
+                <span>Engine (Demo)</span>
+                <strong>448 cc</strong>
+              </div>
+              <div class="featured-spec">
+                <span>Peak Output</span>
+                <strong>41.0 PS / 40 Nm</strong>
+              </div>
+              <div class="featured-spec">
+                <span>Demo Price</span>
+                <strong>₹3,18,000</strong>
+              </div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <a href="vehicle-details.html?id=terrax-450" class="btn btn--primary">Explore TerraX 450</a>
+              <a href="test-ride.html?vehicle=terrax-450" class="btn btn--outline-light">Book Demo Ride</a>
+            </div>
+          </div>
+          <div class="featured-banner__media">
+            <img src="assets/images/featured-motorcycle.webp" alt="TerraX 450 Adventure fictional touring motorcycle visual">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Why Choose Our Showroom -->
+    <section class="section section--surface">
+      <div class="container why-layout">
+        <div class="why-visual">
+          <img src="assets/images/bike-showroom-interior.webp" alt="Bike Showroom demo experience lounge interior">
+          <div class="why-visual__caption">
+            <span>Demo Experience Lounge • Bengaluru</span>
+            <span>Fictional Showcase</span>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">The Showroom Advantage</span>
+          <h2 class="section-title" style="margin-bottom:0.65rem;">Why Choose Our Showroom</h2>
+          <p class="section-subtitle" style="margin-bottom:1.5rem;">Designed around clarity, rider comfort, and zero-pressure demo exploration.</p>
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-card__icon" aria-hidden="true">01</div>
+              <h3>Multiple Vehicle Categories</h3>
+              <p>Compare sport, street, cruiser, commuter, scooter, and electric models under one roof.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card__icon" aria-hidden="true">02</div>
+              <h3>Helpful Demo Guidance</h3>
+              <p>Clear spec sheets and riding-style recommendations tailored to city or highway needs.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card__icon" aria-hidden="true">03</div>
+              <h3>Test Ride Enquiry</h3>
+              <p>Reserve a preferred date, slot, and demo model online in under a minute.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card__icon" aria-hidden="true">04</div>
+              <h3>Transparent Demo Pricing</h3>
+              <p>Upfront illustrative pricing with an interactive monthly payment estimator.</p>
+            </div>
+            <div class="why-card why-card--wide">
+              <div class="why-card__icon" aria-hidden="true">05</div>
+              <h3>Customer Assistance</h3>
+              <p>Friendly walkthroughs on ergonomics, safety gear basics, and electric charging setup (demo showcase).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Compare Bikes -->
+    <section class="section" id="compareSection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Side-by-Side Spec Check</span>
+            <h2 class="section-title">Compare Bikes</h2>
+            <p class="section-subtitle">Select up to three fictional vehicles to compare demo price, engine capacity, illustrative mileage, fuel type, transmission, and vehicle type.</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+            <span class="demo-pill">Demo Information Only</span>
+            <a href="compare.html" class="btn btn--dark">Full Compare Page</a>
+          </div>
+        </div>
+
+        <div class="compare-selector-bar" id="homeCompareSlots"></div>
+        <div id="homeCompareTable"></div>
+      </div>
+    </section>
+
+    <!-- Section 9: Test Ride CTA -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="cta-strip">
+          <div class="cta-strip__body">
+            <span class="eyebrow">Guided Demo Sessions</span>
+            <h2>Experience the Ride Before You Decide</h2>
+            <p>Pick your preferred fictional motorcycle or electric scooter, choose a date and time slot, and preview how our demo test-ride enquiry flow works.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.8rem;">
+              <a href="test-ride.html" class="btn btn--primary btn--lg">Book a Test Ride</a>
+              <a href="all-bikes.html" class="btn btn--outline-light btn--lg">Explore Lineup</a>
+            </div>
+          </div>
+          <div class="cta-strip__media">
+            <img src="assets/images/bike-test-ride.webp" alt="Guided demo test ride experience placeholder">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Customer Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Fictional Visitor Stories</span>
+            <h2 class="section-title">Customer Testimonials</h2>
+            <p class="section-subtitle">Illustrative feedback from fictional demo visitors exploring our showroom lineup.</p>
+          </div>
+          <span class="demo-pill">Fictional Demo Reviews</span>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"Comparing the Strada NX 250 and Veloce R300 side by side made it effortless to pick the right riding posture for daily Bengaluru traffic."</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Aarav Menon (Demo Persona)</strong>
+                <span>Tested Strada NX 250</span>
+              </div>
+              <span class="demo-pill">City Rider</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"The VoltGlide EV-X spec sheet and charging walkthrough answered every range question before my family even stepped into the demo lounge."</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Priya Nair (Demo Persona)</strong>
+                <span>Explored VoltGlide EV-X</span>
+              </div>
+              <span class="demo-pill">EV Commuter</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"Booking a weekend slot for the Horizon C400 Cruiser took less than 30 seconds, and the transparent demo pricing breakdown was super clear."</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Rohan Kulkarni (Demo Persona)</strong>
+                <span>Booked Horizon C400</span>
+              </div>
+              <span class="demo-pill">Touring</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: FAQ -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Quick Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know about this fictional Bike Showroom demo platform.</p>
+        </div>
+
+        <div class="faq-list" id="homeFaqList"></div>
+
+        <div style="text-align:center;margin-top:1.75rem;">
+          <a href="faq.html" class="btn btn--outline">View All FAQs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 12: Footer (hydrated by common.js) -->
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/vehicles.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

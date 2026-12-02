@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — Bike Showroom (Demo)</title>
+  <meta name="description" content="Frequently asked questions about Bike Showroom's fictional vehicle models, comparison tool, and demo test-ride form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="faq">
+  <header id="siteHeader"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>FAQ</span>
+        </nav>
+        <h1>Frequently Asked Questions</h1>
+        <p>Answers regarding our fictional vehicle showcase, comparison tool, electric range figures, and demo test-ride enquiry flow.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-panel" style="max-width:900px;margin-inline:auto;">
+          <div style="display:grid;gap:1rem;">
+            <div class="field">
+              <label for="faqSearch">Search Questions</label>
+              <input id="faqSearch" class="input" type="search" placeholder="Search e.g. compare, electric, test ride, demo...">
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;" role="group" aria-label="Filter FAQs by Category">
+              <button type="button" class="btn btn--primary btn--sm" data-faq-cat="All">All</button>
+              <button type="button" class="btn btn--outline btn--sm" data-faq-cat="Demo Showroom">Demo Showroom</button>
+              <button type="button" class="btn btn--outline btn--sm" data-faq-cat="Test Ride">Test Ride</button>
+              <button type="button" class="btn btn--outline btn--sm" data-faq-cat="Compare">Compare</button>
+              <button type="button" class="btn btn--outline btn--sm" data-faq-cat="Electric">Electric</button>
+              <button type="button" class="btn btn--outline btn--sm" data-faq-cat="Pricing">Pricing</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqPageList"></div>
+
+        <div class="cta-strip" style="margin-top:3rem;">
+          <div class="cta-strip__body">
+            <span class="eyebrow">Still Curious?</span>
+            <h2>Ready to Explore the Lineup?</h2>
+            <p>Browse all 11 fictional two-wheelers or jump into the demo test-ride booking form.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <a href="all-bikes.html" class="btn btn--primary">Browse All Bikes</a>
+              <a href="test-ride.html" class="btn btn--outline-light">Book Demo Test Ride</a>
+            </div>
+          </div>
+          <div class="cta-strip__media">
+            <img src="assets/images/bike-showroom-interior.webp" alt="Bike Showroom Lounge Visual">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/vehicles.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>
